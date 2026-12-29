@@ -1,0 +1,2058 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="34">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>5</ID>
+      <Description>"府加成 [重启游戏需重新附加进程]"</Description>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+      <CheatEntry>
+        <ID>1</ID>
+        <Description>"玩家每满府基准值 [整数，默认4；作为倍数基准，如超级16=4倍、顶级24=6倍]"</Description>
+        <ShowAsSigned>0</ShowAsSigned>
+        <VariableType>4 Bytes</VariableType>
+        <Address>SAN14CE_SC.exe+1A4CCF8</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>2</ID>
+        <Description>"顶级难度电脑每满府加成 [整数，默认24；相对玩家基准4为6倍，改成4即与玩家1:1]"</Description>
+        <ShowAsSigned>0</ShowAsSigned>
+        <VariableType>4 Bytes</VariableType>
+        <Address>SAN14CE_SC.exe+1A4CD20</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>3</ID>
+        <Description>"最大府加成比例 [整数，默认140；满府加成上限百分比]"</Description>
+        <ShowAsSigned>0</ShowAsSigned>
+        <VariableType>4 Bytes</VariableType>
+        <Address>SAN14CE_SC.exe+1A4CD14</Address>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>4</ID>
+        <Description>"超级难度每府额外加成 [整数，默认16；相对玩家基准4为4倍，改成4即与玩家1:1]"</Description>
+        <ShowAsSigned>0</ShowAsSigned>
+        <VariableType>4 Bytes</VariableType>
+        <Address>SAN14CE_SC.exe+1A4CCFC</Address>
+      </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>49</ID>
+      <Description>"一般模式 / 非专家模式 [离散档位，改后重开确认页刷新显示]"</Description>
+      <Options moHideChildren="1"/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+      <CheatEntry>
+        <ID>44</ID>
+        <Description>"设定1"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>6</ID>
+          <Description>"难易度 [0初级 1中级 2高级 3超级 4顶级]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BCC8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>7</ID>
+          <Description>"自动发生历史事件 [0发生 1不发生]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BCDC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>8</ID>
+          <Description>"恢复伤兵 [0少 1标准 2多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD20</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>9</ID>
+          <Description>"提案 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD28</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>10</ID>
+          <Description>"灾害 [0少 1标准 2多 3无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD24</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>11</ID>
+          <Description>"战死 [0少 1标准 2多 3无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BCD0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>12</ID>
+          <Description>"寿命 [0史实 1长寿 2无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BCCC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>13</ID>
+          <Description>"女性武将 [0登场 1仅限事件]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD18</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>14</ID>
+          <Description>"在野武将登场城市 [0史实 1虚构]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD19</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>45</ID>
+        <Description>"设定2"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>15</ID>
+          <Description>"战法伤害 [0小 1标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD58</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>16</ID>
+          <Description>"单挑 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD5C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>17</ID>
+          <Description>"包围占领 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD60</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>18</ID>
+          <Description>"邻接区域效果 [0标准 1中 2大]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD64</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>19</ID>
+          <Description>"恢复耐久 [0小 1标准 2大]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD68</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>20</ID>
+          <Description>"伤兵 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD6C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>21</ID>
+          <Description>"武将负伤 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD70</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>46</ID>
+        <Description>"设定3"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>22</ID>
+          <Description>"显示敌部队情报 [0全部 1部分]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD74</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>23</ID>
+          <Description>"合作效果 [0小 1标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD78</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>24</ID>
+          <Description>"武将的血缘关系 [0史实 1虚构]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD7C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>25</ID>
+          <Description>"截断兵站效果 [0小 1标准 2大]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD80</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>26</ID>
+          <Description>"自动占领范围 [0标准 1大]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD84</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>27</ID>
+          <Description>"燃烧伤害 [0标准 1大]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD88</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>28</ID>
+          <Description>"士气影响 [0标准 1大]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD8C</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>47</ID>
+        <Description>"设定4"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>29</ID>
+          <Description>"合并势力 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD98</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>30</ID>
+          <Description>"交易的移动天数 [0少 1标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BD9C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>31</ID>
+          <Description>"来自异民族势力的攻击 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDA0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>32</ID>
+          <Description>"输送部队的机动 [0标准 1快速]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDA4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>33</ID>
+          <Description>"俘虏 [0标准 1多 2无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDA8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>34</ID>
+          <Description>"敌势力的计略执行 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDAC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>35</ID>
+          <Description>"敌势力的解除执行 [0标准 1多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDB0</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>48</ID>
+        <Description>"设定5"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>36</ID>
+          <Description>"名胜效果 [0小 1标准 2大]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDB4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>37</ID>
+          <Description>"名胜投资的执行费用 [0少 1标准 2多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDB8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>38</ID>
+          <Description>"名胜投资的执行天数 [0少 1标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDBC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>39</ID>
+          <Description>"初始功劳 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDC0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>40</ID>
+          <Description>"功劳获得 [0标准 1多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDC4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>41</ID>
+          <Description>"降将 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDC8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>42</ID>
+          <Description>"军情获得 [0少 1标准 2多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDCC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>43</ID>
+          <Description>"雇用武将 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDD0</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>117</ID>
+      <Description>"专家模式 [精细数值，改后重开确认页刷新显示]"</Description>
+      <Options moHideChildren="1"/>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+      <CheatEntry>
+        <ID>111</ID>
+        <Description>"设定1"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>50</ID>
+          <Description>"难易度 [0初级 1中级 2高级 3超级 4顶级]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDD4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>51</ID>
+          <Description>"自动发生历史事件 [0发生 1不发生]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BDEC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>52</ID>
+          <Description>"恢复伤兵 [0少 1标准 2多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BE04</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>53</ID>
+          <Description>"提案 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BE1C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>54</ID>
+          <Description>"灾害 [百分比数值，100=标准，越小越少/越大越多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BE34</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>55</ID>
+          <Description>"战死 [百分比数值，100=标准，越小越少/越大越多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BE4C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>56</ID>
+          <Description>"寿命 [0史实 1长寿 2无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BE64</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>57</ID>
+          <Description>"女性武将 [0登场 1仅限事件]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BE7C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>58</ID>
+          <Description>"在野武将登场城市 [0史实 1虚构]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BE94</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>112</ID>
+        <Description>"设定2"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>59</ID>
+          <Description>"战法伤害 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BEAC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>60</ID>
+          <Description>"单挑 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BEC4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>61</ID>
+          <Description>"包围占领 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BEDC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>62</ID>
+          <Description>"自势力邻接区域效果 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BEF4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>63</ID>
+          <Description>"他势力邻接区域效果 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BF0C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>64</ID>
+          <Description>"恢复耐久 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BF24</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>65</ID>
+          <Description>"伤兵 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BF3C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>66</ID>
+          <Description>"武将负伤 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BF54</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>113</ID>
+        <Description>"设定3"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>67</ID>
+          <Description>"显示敌部队情报 [0全部 1部分]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BF6C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>68</ID>
+          <Description>"合作效果 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BF84</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>69</ID>
+          <Description>"武将的血缘关系 [0史实 1虚构]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BF9C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>70</ID>
+          <Description>"截断兵站效果 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BFB4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>71</ID>
+          <Description>"自动占领范围 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BFCC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>72</ID>
+          <Description>"燃烧伤害 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BFE4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>73</ID>
+          <Description>"士气影响 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4BFFC</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>114</ID>
+        <Description>"设定4"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>74</ID>
+          <Description>"合并势力 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C014</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>75</ID>
+          <Description>"交易的移动天数 [百分比数值，100=标准，越小越快]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C02C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>76</ID>
+          <Description>"来自异民族势力的攻击 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C044</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>77</ID>
+          <Description>"输送部队的机动 [百分比数值，100=标准，越大越快]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C05C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>78</ID>
+          <Description>"自势力的俘虏 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C074</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>79</ID>
+          <Description>"他势力的俘虏 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C08C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>80</ID>
+          <Description>"敌势力的计略执行 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C0A4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>81</ID>
+          <Description>"敌势力的解除执行 [0标准 1多]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C0BC</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>115</ID>
+        <Description>"设定5"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>82</ID>
+          <Description>"名胜效果的初始值 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C0D4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>83</ID>
+          <Description>"名胜发展时的效果 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C0EC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>84</ID>
+          <Description>"名胜投资的执行费用 [百分比数值，100=标准，越小越省钱]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C104</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>85</ID>
+          <Description>"名胜投资的执行天数 [百分比数值，100=标准，越小越快]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C11C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>86</ID>
+          <Description>"初始功劳 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C134</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>87</ID>
+          <Description>"功劳获得 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C14C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>88</ID>
+          <Description>"降将 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C164</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>89</ID>
+          <Description>"自势力获得的军情 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C17C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>90</ID>
+          <Description>"他势力获得的军情 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C194</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>91</ID>
+          <Description>"雇用武将 [0有 1无]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C1AC</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      <CheatEntry>
+        <ID>116</ID>
+        <Description>"设定6"</Description>
+        <Options moHideChildren="1"/>
+        <GroupHeader>1</GroupHeader>
+        <CheatEntries>
+        <CheatEntry>
+          <ID>92</ID>
+          <Description>"武将经验获得 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C1C4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>93</ID>
+          <Description>"战法的合作 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C1DC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>94</ID>
+          <Description>"地形导致的机动降低 [百分比数值，100=标准，越小影响越弱]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C1F4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>95</ID>
+          <Description>"地形导致的士气减少 [百分比数值，100=标准，越小影响越弱]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C20C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>96</ID>
+          <Description>"区域治安上升 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C224</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>97</ID>
+          <Description>"区域开发值上升 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C23C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>98</ID>
+          <Description>"灾害影响 [百分比数值，100=标准，越小影响越弱]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C254</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>99</ID>
+          <Description>"自势力资金收入 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C26C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>100</ID>
+          <Description>"自势力兵粮收入 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C284</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>101</ID>
+          <Description>"自势力士兵收入 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C29C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>102</ID>
+          <Description>"他势力资金收入 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C2B4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>103</ID>
+          <Description>"他势力兵粮收入 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C2CC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>104</ID>
+          <Description>"他势力士兵收入 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C2E4</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>105</ID>
+          <Description>"建筑物效果范围 [格数增量，0=标准，1=+1格]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C2FC</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>106</ID>
+          <Description>"伪报成功率 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C314</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>107</ID>
+          <Description>"耐久上限 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C32C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>108</ID>
+          <Description>"交易友好度上升 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C344</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>109</ID>
+          <Description>"兵粮消耗 [百分比数值，100=标准，越小越省粮]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C35C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>110</ID>
+          <Description>"离间导致的忠诚下降 [百分比数值，100=标准]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4C374</Address>
+        </CheatEntry>
+        </CheatEntries>
+      </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>121</ID>
+      <Description>"地图滤镜 [可自由填数字调节阈值，默认不启用]"</Description>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>127</ID>
+          <Description>"地图滤镜阈值（可自由调节） [勾选后在下方直接填数字；默认4.5/5.5]"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{
+  适用版本：三国志14 威力加强传承版套装 1.0.2.0（SAN14CE_SC.exe）
+  作用说明：为地图暗色战略滤镜的两处视角阈值建立独立浮点变量，不改动共享只读常量池。
+  使用方式：先附加运行中的游戏进程，勾选本项后，在下方两个子条目直接双击修改数值；
+            阈值1原值4.5，改6～9可让全景（5/6档）保持明亮写实地形，改2.5会更早切入暗色；
+            阈值2原值5.5，控制更远景的二阶渲染过渡阈值。
+            取消勾选即可恢复原始指令字节。
+  注意事项：本脚本仅修改运行期内存，不改动磁盘 exe；需在游戏启动后再勾选。
+}
+[ENABLE]
+aobscanmodule(map_filter_aob, SAN14CE_SC.exe, F3 0F 10 05 14 FD 32 01 45 33 E4 0F 2F C6 76 0A 8B C1 89 4D C4 E9 D3 FE FF FF F3 0F 10 05 02 FD 32 01 41 8B C4 0F 2F C6 0F 96 C0 83 C0 03 E9 B7 FE FF FF)
+alloc(map_filter_mem, 2048, SAN14CE_SC.exe)
+label(map_filter1_code)
+label(map_filter2_code)
+label(map_filter1_ret)
+label(map_filter2_ret)
+label(map_filter1_val)
+label(map_filter2_val)
+registersymbol(map_filter_aob)
+registersymbol(map_filter1_val)
+registersymbol(map_filter2_val)
+
+map_filter_mem:
+map_filter1_val:
+  dd (float)4.5
+map_filter2_val:
+  dd (float)5.5
+
+map_filter1_code:
+  movss xmm0, [map_filter1_val]
+  jmp map_filter1_ret
+
+map_filter2_code:
+  movss xmm0, [map_filter2_val]
+  jmp map_filter2_ret
+
+map_filter_aob:
+  jmp map_filter1_code
+  db 90 90 90
+map_filter1_ret:
+
+map_filter_aob+1A:
+  jmp map_filter2_code
+  db 90 90 90
+map_filter2_ret:
+
+[DISABLE]
+map_filter_aob:
+  db F3 0F 10 05 14 FD 32 01
+
+map_filter_aob+1A:
+  db F3 0F 10 05 02 FD 32 01
+
+unregistersymbol(map_filter2_val)
+unregistersymbol(map_filter1_val)
+unregistersymbol(map_filter_aob)
+dealloc(map_filter_mem)
+</AssemblerScript>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>128</ID>
+              <Description>"影响地图滤镜阈值1 [Float，默认4.5；改6～9全景去暗色，改2.5提前变暗]"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Float</VariableType>
+              <Address>map_filter1_val</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>129</ID>
+              <Description>"影响地图滤镜阈值2 [Float，默认5.5；远景二阶过渡阈值]"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Float</VariableType>
+              <Address>map_filter2_val</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>122</ID>
+      <Description>"视角相关 [看海/全景/显示部队，重启游戏需重新附加进程]"</Description>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>125</ID>
+          <Description>"视角远近 [0～6整数档位，0超近 2默认 4显示部队/城池 5全景略图 6星空暗角；可勾选锁定]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1B678E0</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>126</ID>
+          <Description>"视角上限（可自由调节） [勾选后在下方直接填数字；默认6，改5看海防星空暗角]"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{
+  适用版本：三国志14 威力加强传承版套装 1.0.2.0（SAN14CE_SC.exe）
+  作用说明：建立独立视角上限整数变量，并同步替换距离映射函数内的 cmp 上限、浮点上限与 mov 钳制三处，
+            不改动共享只读常量池；内部自动将输入值钳制在 0～6 之间以防越界崩溃。
+  使用方式：先附加运行中的游戏进程，勾选本项后，在下方子条目直接双击填写 0～6：
+            默认6；填5可看海并防止拉出星空暗角；填4可限制为显示部队的远景。
+            取消勾选即可恢复原始指令字节。
+  注意事项：本脚本仅修改运行期内存，不改动磁盘 exe；需在游戏启动后再勾选。
+}
+[ENABLE]
+aobscanmodule(cam_max_tier_aob, SAN14CE_SC.exe, 41 FF C1 48 FF C0 48 83 F8 06 7E C4 F3 0F 10 05 F4 8F 33 01 C7 02 06 00 00 00 45 89 18 E9 E7)
+alloc(cam_max_mem, 2048, SAN14CE_SC.exe)
+label(cam_max_code)
+label(cam_min_ok)
+label(cam_max_ok)
+label(cam_do_loop)
+label(cam_max_ret)
+label(cam_max_val)
+registersymbol(cam_max_tier_aob)
+registersymbol(cam_max_val)
+
+cam_max_mem:
+cam_max_val:
+  dd 6
+
+cam_max_code:
+  push rcx
+  mov ecx, [cam_max_val]
+  test ecx, ecx
+  jns cam_min_ok
+  xor ecx, ecx
+cam_min_ok:
+  cmp ecx, 6
+  jle cam_max_ok
+  mov ecx, 6
+cam_max_ok:
+  movsxd rcx, ecx
+  cmp rax, rcx
+  jle cam_do_loop
+  cvtsi2ss xmm0, ecx
+  mov [rdx], ecx
+  pop rcx
+  jmp cam_max_ret
+cam_do_loop:
+  pop rcx
+  jmp cam_max_tier_aob-30
+
+cam_max_tier_aob+06:
+  jmp cam_max_code
+  db 90 90 90 90 90 90 90 90 90 90 90 90 90 90 90
+cam_max_ret:
+
+[DISABLE]
+cam_max_tier_aob+06:
+  db 48 83 F8 06 7E C4 F3 0F 10 05 F4 8F 33 01 C7 02 06 00 00 00
+
+unregistersymbol(cam_max_val)
+unregistersymbol(cam_max_tier_aob)
+dealloc(cam_max_mem)
+</AssemblerScript>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>130</ID>
+              <Description>"视角上限值 [0～6整数，默认6；改5看海防星空暗角，改4限制为显示部队远景]"</Description>
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>cam_max_val</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>123</ID>
+      <Description>"顶级难度功能解锁 [双模式通用，默认不启用]"</Description>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>124</ID>
+          <Description>"解锁顶级难度「指挥武将一览」战法面板 [勾选启用/取消恢复，进入剧本或读档前勾选]"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{
+  适用版本：三国志14 威力加强传承版套装 1.0.2.0（SAN14CE_SC.exe）
+  作用说明：解除顶级难度（Difficulty == 4）下右侧羽扇图标「指挥武将一览」按钮的置灰禁用。
+            一般模式与专家模式共用同一个 GetDifficulty() 调用点（+0x888D57）。
+  使用方式：先附加运行中的游戏进程，在进入顶级难度剧本或读取存档前勾选本项；
+            若已进入战局，勾选后需重新读档或重开剧本让界面重建按钮状态。
+            取消勾选即可恢复原始指令字节（75 46）。
+  注意事项：本脚本仅修改运行期内存，不改动磁盘 exe；需在游戏启动进入主界面后再勾选。
+  实测范围：已验证一般模式/专家模式顶级难度可打开面板、任命武将、30天倒计时归零并显示战法按钮；
+            尚未在接敌蓄满战法槽后实测手动释放，实战时请留意是否仍受其他逻辑影响。
+}
+[ENABLE]
+aobscanmodule(cmdpanel_unlock_aob, SAN14CE_SC.exe, FF 48 8B C8 E8 2C 50 B6 FF 83 F8 04 75 46 49 8B 87 78)
+assert(cmdpanel_unlock_aob+0C, 75 46)
+registersymbol(cmdpanel_unlock_aob)
+
+// 将 jne +0x46 (75 46) 改为无条件跳过置灰调用 jmp +0x46 (EB 46)
+cmdpanel_unlock_aob+0C:
+  db EB 46
+
+[DISABLE]
+assert(cmdpanel_unlock_aob+0C, EB 46)
+cmdpanel_unlock_aob+0C:
+  db 75 46
+unregistersymbol(cmdpanel_unlock_aob)
+</AssemblerScript>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>131</ID>
+      <Description>"看海与控制扩展 [切换当前控制势力，默认不锁定]"</Description>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>132</ID>
+          <Description>"玩家当前控制势力 [Byte，0=交还电脑观战，非0=对应势力ID；载入存档后使用]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>"SAN14CE_SC.exe"+2783158</Address>
+          <Offsets>
+            <Offset>3A</Offset>
+            <Offset>871E8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>133</ID>
+          <Description>"当前日期-年 [只读参考，载入存档后有效]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>2 Bytes</VariableType>
+          <Address>"SAN14CE_SC.exe"+2783158</Address>
+          <Offsets>
+            <Offset>34</Offset>
+            <Offset>871E8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>134</ID>
+          <Description>"当前日期-月 [只读参考，载入存档后有效]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>"SAN14CE_SC.exe"+2783158</Address>
+          <Offsets>
+            <Offset>36</Offset>
+            <Offset>871E8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>135</ID>
+          <Description>"当前日期-日 [只读参考，载入存档后有效]"</Description>
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Byte</VariableType>
+          <Address>"SAN14CE_SC.exe"+2783158</Address>
+          <Offsets>
+            <Offset>37</Offset>
+            <Offset>871E8</Offset>
+          </Offsets>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>140</ID>
+          <Description>"打开君主切换器 [勾选打开独立窗口；支持交还电脑/接回上次君主/随机观战]"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{
+  适用版本：三国志14 威力加强传承版套装 1.0.2.0（SAN14CE_SC.exe）
+  作用说明：提供图形化「君主切换器」弹窗，完整迁移独立工具的映射核验、交叉校验、
+            写前静默采样、单字节写入、写后即时回读及 1.1 秒驻军只读观察逻辑。
+  使用方式：先附加运行中的 SAN14CE_SC.exe 并载入战略存档，勾选本项即可打开窗口；
+            取消勾选或关闭窗口即可安全退出。默认不激活，打开修改表时不会自动弹出。
+  注意事项：本脚本仅在用户点击按钮时写入组 2 +0x3A 这 1 个字节，不修改游戏文件或配置；
+            请勿点击游戏设定中的「自动操作」。
+}
+[ENABLE]
+{$lua}
+if syntaxcheck then return end
+
+local function utf16le_to_utf8(bytes)
+  if not bytes then return '' end
+  local out = {}
+  local i = 1
+  local n = #bytes
+  while i + 1 &lt;= n do
+    local lo = bytes[i]
+    local hi = bytes[i + 1]
+    local cp = lo + hi * 256
+    if cp == 0 then break end
+    if cp &gt;= 0xD800 and cp &lt;= 0xDBFF and i + 3 &lt;= n then
+      local lo2 = bytes[i + 2]
+      local hi2 = bytes[i + 3]
+      local cp2 = lo2 + hi2 * 256
+      if cp2 &gt;= 0xDC00 and cp2 &lt;= 0xDFFF then
+        cp = 0x10000 + (cp - 0xD800) * 1024 + (cp2 - 0xDC00)
+        i = i + 2
+      end
+    end
+    if cp &lt; 0x80 then
+      out[#out + 1] = string.char(cp)
+    elseif cp &lt; 0x800 then
+      out[#out + 1] = string.char(
+        192 + math.floor(cp / 64),
+        128 + (cp % 64)
+      )
+    elseif cp &lt; 0x10000 then
+      out[#out + 1] = string.char(
+        224 + math.floor(cp / 4096),
+        128 + (math.floor(cp / 64) % 64),
+        128 + (cp % 64)
+      )
+    else
+      out[#out + 1] = string.char(
+        240 + math.floor(cp / 262144),
+        128 + (math.floor(cp / 4096) % 64),
+        128 + (math.floor(cp / 64) % 64),
+        128 + (cp % 64)
+      )
+    end
+    i = i + 2
+  end
+  return (table.concat(out):gsub('^%s+', ''):gsub('%s+$', ''))
+end
+
+local function bytes_eq(a, b)
+  if not a or not b or #a ~= #b then return false end
+  for i = 1, #a do
+    if a[i] ~= b[i] then return false end
+  end
+  return true
+end
+
+local function bytes_all_zero(a)
+  if not a then return true end
+  for i = 1, #a do
+    if a[i] ~= 0 then return false end
+  end
+  return true
+end
+
+local function bytes_hex(a)
+  if not a then return '' end
+  local t = {}
+  for i = 1, #a do
+    t[i] = string.format('%02X', a[i])
+  end
+  return table.concat(t, '-')
+end
+
+local function valid_ptr(p)
+  return p ~= nil and p &gt;= 0x10000 and p &lt; 0x800000000000 and (p % 8) == 0
+end
+
+local function read_u16(addr)
+  local b = readBytes(addr, 2, true)
+  if not b or #b &lt; 2 then return nil end
+  return b[1] + b[2] * 256
+end
+
+local function read_u32(addr)
+  local b = readBytes(addr, 4, true)
+  if not b or #b &lt; 4 then return nil end
+  return b[1] + b[2] * 256 + b[3] * 65536 + b[4] * 16777216
+end
+
+local function read_u8(addr)
+  local b = readBytes(addr, 1, true)
+  if not b or #b &lt; 1 then return nil end
+  return b[1]
+end
+
+local function slice_bytes(buf, start1, len)
+  local out = {}
+  for i = 0, len - 1 do
+    out[i + 1] = buf[start1 + i]
+  end
+  return out
+end
+
+local function slice_u16(buf, off0)
+  return buf[off0 + 1] + buf[off0 + 2] * 256
+end
+
+local function slice_u32(buf, off0)
+  return buf[off0 + 1] + buf[off0 + 2] * 256 + buf[off0 + 3] * 65536 + buf[off0 + 4] * 16777216
+end
+
+local function slice_u64(buf, off0)
+  local lo = slice_u32(buf, off0)
+  local hi = slice_u32(buf, off0 + 4)
+  return lo + hi * 4294967296
+end
+
+local function is_cjk_first(bytes)
+  if not bytes or #bytes &lt; 2 then return false end
+  local cp = bytes[1] + bytes[2] * 256
+  return cp &gt;= 0x4E00 and cp &lt;= 0x9FFF
+end
+
+local ROOT_RVA = 0x2783158
+local FORCE_STRIDE = 0x268
+local DISTRICT_STRIDE = 0x30
+local PERSON_STRIDE = 0x228
+local CITY_STRIDE = 0x168
+local FORCE_COUNT = 52
+local DISTRICT_COUNT = 52
+local PERSON_COUNT = 0x73B
+local CITY_COUNT = 52
+
+local state = _G.SAN14CE_RulerSwitch
+if not state then
+  state = {
+    last = nil,
+    lastIdentity = nil,
+    lastDate = 0,
+    form = nil,
+    timer = nil,
+    closing = false,
+  }
+  _G.SAN14CE_RulerSwitch = state
+end
+
+if state.form then
+  pcall(function() state.form.show(); state.form.bringToFront() end)
+  return
+end
+
+local session = nil
+local available = {}
+local expected = 0
+local ready = false
+local observing = false
+local pendingTarget = 0
+local beforeCities = {}
+local actionText = ''
+
+local function get_base_and_size()
+  local pid = getOpenedProcessID()
+  if not pid or pid == 0 then
+    error('尚未附加游戏进程，请先在 CE 中附加 SAN14CE_SC.exe。')
+  end
+  local base = getAddressSafe('SAN14CE_SC.exe')
+  if not base or not valid_ptr(base) then
+    error('未找到 SAN14CE_SC.exe 模块，请确认已附加正确进程。')
+  end
+  local sz = nil
+  if getModuleSize then
+    local ok, v = pcall(getModuleSize, 'SAN14CE_SC.exe')
+    if ok and type(v) == 'number' and v &gt; ROOT_RVA then sz = v end
+  end
+  if not sz then sz = 0x10000000 end
+  return pid, base, sz
+end
+
+local function check_vtable(obj, base, imgSize)
+  local vt = readQword(obj)
+  if not vt or vt &lt; base + 0x1000 or vt &gt;= base + imgSize then
+    error('对象虚表不在游戏映像内，已停止操作。')
+  end
+end
+
+local function read_mapping(base, imgSize)
+  local root = readQword(base + ROOT_RVA)
+  if not valid_ptr(root) then error('游戏映射根指针无效，请先载入存档并点击刷新状态。') end
+  local m = {
+    root = root,
+    control = readQword(root + 0x871E8),
+    forces = readQword(root + 0xDF30),
+    districts = readQword(root + 0xE0D0),
+    persons = readQword(root + 0x73A50),
+    cities = readQword(root + 0xDD38),
+  }
+  if not valid_ptr(m.control) or not valid_ptr(m.forces) or not valid_ptr(m.districts) or
+     not valid_ptr(m.persons) or not valid_ptr(m.cities) then
+    error('游戏映射指针无效，请先载入存档并点击刷新状态。')
+  end
+  check_vtable(m.control, base, imgSize)
+  check_vtable(m.forces, base, imgSize)
+  check_vtable(m.districts, base, imgSize)
+  check_vtable(m.persons, base, imgSize)
+  check_vtable(m.cities, base, imgSize)
+  return m
+end
+
+local function same_mapping(a, b)
+  return a and b and a.root == b.root and a.control == b.control and
+    a.forces == b.forces and a.districts == b.districts and
+    a.persons == b.persons and a.cities == b.cities
+end
+
+local function read_date(m)
+  local b = readBytes(m.control + 0x34, 4, true)
+  if not b or #b &lt; 4 then error('游戏日期读取失败。') end
+  local y = b[1] + b[2] * 256
+  local mo = b[3]
+  local da = b[4]
+  if y &lt; 100 or y &gt; 9999 or mo &lt; 1 or mo &gt; 12 or da &lt; 1 or da &gt; 31 then
+    error('游戏日期无效，请先载入存档。')
+  end
+  return y * 10000 + mo * 100 + da, string.format('%d年%d月%d日', y, mo, da)
+end
+
+local function connect_session()
+  local pid, base, imgSize = get_base_and_size()
+  local m = read_mapping(base, imgSize)
+  local sk = readBytes(m.control + 0x2E, 6, true)
+  if not sk or #sk &lt; 6 then error('剧本状态读取失败。') end
+  local dnum, dtxt = read_date(m)
+  local s = {
+    pid = pid,
+    base = base,
+    imgSize = imgSize,
+    map = m,
+    scenarioKey = sk,
+    identity = string.format('%d/%s', pid, bytes_hex(sk)),
+    connectedDate = dnum,
+    dateText = dtxt,
+  }
+  return s
+end
+
+local function check_mapping(s)
+  if not s then error('尚未连接游戏进程。') end
+  local pid, base, imgSize = get_base_and_size()
+  if pid ~= s.pid or base ~= s.base then
+    error('游戏进程已改变，请点击刷新状态重新连接。')
+  end
+  local m = read_mapping(base, imgSize)
+  if not same_mapping(s.map, m) then
+    error('游戏映射已改变，请点击刷新状态重新连接。')
+  end
+  local sk = readBytes(m.control + 0x2E, 6, true)
+  if not bytes_eq(s.scenarioKey, sk) then
+    error('剧本状态已改变，请点击刷新状态重新连接。')
+  end
+  local dnum, dtxt = read_date(m)
+  if dnum &lt; s.connectedDate then
+    error('游戏日期已回退，请点击刷新状态重新连接。')
+  end
+  s.connectedDate = dnum
+  s.dateText = dtxt
+end
+
+local function read_cities(s)
+  check_mapping(s)
+  local list = {}
+  for row = 0, CITY_COUNT - 1 do
+    local b = readBytes(s.map.cities + row * CITY_STRIDE, 0x40, true)
+    if b and #b == 0x40 then
+      local vt = slice_u64(b, 0)
+      if vt &gt;= s.base + 0x1000 and vt &lt; s.base + s.imgSize then
+        local id = slice_u16(b, 0x10)
+        local nameBytes = slice_bytes(b, 0x13, 8)
+        local name = utf16le_to_utf8(nameBytes)
+        local soldiers = slice_u32(b, 0x3C)
+        local district = slice_u32(b, 0x30)
+        if id &gt; 0 and id &lt; 47 and name ~= '' and is_cjk_first(nameBytes) then
+          list[#list + 1] = { id = id, name = name, soldiers = soldiers, district = district }
+        end
+      end
+    end
+  end
+  check_mapping(s)
+  return list
+end
+
+local function require_loaded(s)
+  read_date(s.map)
+  local flag = readBytes(s.map.control + 0x450, 16, true)
+  if bytes_all_zero(flag) then
+    error('尚未确认进入有效战略局面。请载入存档，必要时推进一旬后点击刷新状态。')
+  end
+  local owners = {}
+  local cities = read_cities(s)
+  for _, c in ipairs(cities) do
+    if c.district &lt; DISTRICT_COUNT then
+      local d = readBytes(s.map.districts + c.district * DISTRICT_STRIDE + 0x10, 4, true)
+      if d and #d == 4 then
+        local id = d[1]
+        if d[2] ~= 0 and id &gt; 0 and id &lt; FORCE_COUNT then
+          local ruler = read_u16(s.map.forces + id * FORCE_STRIDE + 0x10)
+          if ruler and ruler ~= 0 then owners[id] = true end
+        end
+      end
+    end
+  end
+  local cnt = 0
+  for _ in pairs(owners) do cnt = cnt + 1 end
+  if cnt == 0 then
+    error('没有可核实的普通城市与势力归属，请载入战略存档后点击刷新状态。')
+  end
+  return owners
+end
+
+local function read_forces(s)
+  check_mapping(s)
+  local owners = require_loaded(s)
+  local byRuler = {}
+  local byForce = {}
+  for row = 0, DISTRICT_COUNT - 1 do
+    local d = readBytes(s.map.districts + row * DISTRICT_STRIDE, 0x14, true)
+    if d and #d == 0x14 and d[0x12] == 1 then
+      local id = d[0x11]
+      local ruler = slice_u16(d, 0x12)
+      if id &gt; 0 and id &lt; FORCE_COUNT and ruler &gt; 0 and owners[id] then
+        if byForce[id] or byRuler[ruler] then
+          error('有效势力记录存在冲突，已停止操作。')
+        end
+        local forceRuler = read_u16(s.map.forces + id * FORCE_STRIDE + 0x10)
+        if forceRuler == ruler then
+          local f = { id = id, ruler = ruler, districtRow = row, personAddr = 0, name = '' }
+          byForce[id] = f
+          byRuler[ruler] = f
+        end
+      end
+    end
+  end
+  local fcnt = 0
+  for _ in pairs(byForce) do fcnt = fcnt + 1 end
+  if fcnt == 0 then error('未发现有效势力，请先载入游戏存档。') end
+
+  local found = {}
+  local foundCnt = 0
+  local CHUNK = 64
+  local row = 0
+  while row &lt; PERSON_COUNT do
+    local cnt = math.min(CHUNK, PERSON_COUNT - row)
+    local chunkBytes = readBytes(s.map.persons + row * PERSON_STRIDE, cnt * PERSON_STRIDE, true)
+    if not chunkBytes or #chunkBytes &lt; cnt * PERSON_STRIDE then
+      error('人物表读取失败，请稍后刷新重试。')
+    end
+    for k = 0, cnt - 1 do
+      local off = k * PERSON_STRIDE
+      local id = slice_u16(chunkBytes, off + 0x10)
+      local f = byRuler[id]
+      if id &gt; 0 and f then
+        if found[id] then error('君主人物 ID 重复，已停止操作。') end
+        local vt = slice_u64(chunkBytes, off)
+        if vt &lt; s.base + 0x1000 or vt &gt;= s.base + s.imgSize then
+          error('君主人物记录已变化，请刷新状态。')
+        end
+        local surname = utf16le_to_utf8(slice_bytes(chunkBytes, off + 0x13, 0x12))
+        local given = utf16le_to_utf8(slice_bytes(chunkBytes, off + 0x25, 0x1C))
+        local name = surname .. given
+        if name == '' then error('君主姓名为空，请刷新状态。') end
+        f.personAddr = s.map.persons + (row + k) * PERSON_STRIDE
+        f.name = name
+        found[id] = true
+        foundCnt = foundCnt + 1
+      end
+    end
+    row = row + cnt
+  end
+  if foundCnt ~= fcnt then
+    error('部分君主人物记录无法核实，请刷新状态。')
+  end
+  check_mapping(s)
+  local list = {}
+  for _, f in pairs(byForce) do list[#list + 1] = f end
+  table.sort(list, function(a, b) return a.id &lt; b.id end)
+  return list
+end
+
+local function validate_force(s, f)
+  if not f or f.id &lt;= 0 or f.id &gt;= FORCE_COUNT or f.districtRow &lt; 0 or f.districtRow &gt;= DISTRICT_COUNT then
+    error('所选君主无效。')
+  end
+  local d = readBytes(s.map.districts + f.districtRow * DISTRICT_STRIDE + 0x10, 4, true)
+  if not d or #d &lt; 4 then error('区划记录读取失败。') end
+  local ruler = slice_u16(d, 2)
+  local forceRuler = read_u16(s.map.forces + f.id * FORCE_STRIDE + 0x10)
+  if d[1] ~= f.id or d[2] ~= 1 or ruler ~= f.ruler or forceRuler ~= f.ruler then
+    error('所选势力或君主已变化，请点击刷新状态。')
+  end
+  local p = readBytes(f.personAddr + 0x10, 0x30, true)
+  if not p or #p &lt; 0x30 then error('君主人物记录读取失败。') end
+  local pid = slice_u16(p, 0)
+  local pname = utf16le_to_utf8(slice_bytes(p, 3, 0x12)) .. utf16le_to_utf8(slice_bytes(p, 0x15, 0x1C))
+  if pid ~= f.ruler or pname ~= f.name then
+    error('君主姓名或人物记录已变化，请点击刷新状态。')
+  end
+end
+
+local function find_force(id)
+  for _, f in ipairs(available) do
+    if f.id == id then return f end
+  end
+  return nil
+end
+
+local function write_once(s, expVal, target, previous)
+  local value = target and target.id or 0
+  if value == expVal then error('目标已是当前控制值，无需写入。') end
+  check_mapping(s)
+  local owners = require_loaded(s)
+  if target and not owners[target.id] then
+    error('所选势力已无可核实的普通城市，请刷新状态。')
+  end
+  if target then validate_force(s, target) end
+  if expVal ~= 0 then validate_force(s, previous) end
+  if expVal ~= 0 then
+    local f1 = readBytes(s.map.control + 0x36, 7, true)
+    local e1 = readBytes(s.map.control + 0x450, 4, true)
+    sleep(250)
+    local f2 = readBytes(s.map.control + 0x36, 7, true)
+    local e2 = readBytes(s.map.control + 0x450, 4, true)
+    if not bytes_eq(f1, f2) or not bytes_eq(e1, e2) then
+      error('控制记录正在变化，请等游戏停止结算后再操作。')
+    end
+  end
+  check_mapping(s)
+  if target then validate_force(s, target) end
+  if expVal ~= 0 then validate_force(s, previous) end
+  local cur = read_u8(s.map.control + 0x3A)
+  if cur ~= expVal then
+    error('当前控制值已变化，未写入，请点击刷新状态。')
+  end
+  local ok = writeBytes(s.map.control + 0x3A, value)
+  if ok == false then error('单字节写入失败，不会重试。') end
+  local after = read_u8(s.map.control + 0x3A)
+  if after ~= nil then
+    return string.format('已写入 %d，即时回读 %d。', value, after)
+  end
+  return string.format('已写入 %d，即时回读失败。', value)
+end
+
+local function diff_cities_summary(beforeList, afterList)
+  local old = {}
+  for _, c in ipairs(beforeList) do old[c.id] = c.soldiers end
+  local total = 0
+  for _ in pairs(old) do total = total + 1 end
+  local changed = 0
+  for _, c in ipairs(afterList) do
+    if old[c.id] ~= nil and old[c.id] ~= c.soldiers then
+      changed = changed + 1
+    end
+  end
+  return string.format('驻军只读对照 %d 城，变化 %d 城', total, changed)
+end
+
+-- 创建原生 CE 中文窗口
+local frm = createForm(false)
+frm.Caption = '三国志14 传承版 · 君主切换'
+frm.Width = 560
+frm.Height = 325
+frm.BorderStyle = 'bsSingle'
+frm.Position = 'poScreenCenter'
+frm.Font.Name = 'Microsoft YaHei UI'
+frm.Font.Size = 9
+state.form = frm
+
+local lblTitle = createLabel(frm)
+lblTitle.Caption = '君主切换'
+lblTitle.Left = 16
+lblTitle.Top = 12
+lblTitle.Width = 520
+lblTitle.Height = 28
+lblTitle.Font.Size = 14
+lblTitle.Font.Style = '[fsBold]'
+
+local lblCurrent = createLabel(frm)
+lblCurrent.Caption = '当前控制：尚未连接'
+lblCurrent.Left = 16
+lblCurrent.Top = 46
+lblCurrent.Width = 524
+lblCurrent.Height = 22
+
+local lblChoice = createLabel(frm)
+lblChoice.Caption = '目标君主'
+lblChoice.Left = 16
+lblChoice.Top = 80
+lblChoice.Width = 68
+lblChoice.Height = 22
+
+local cbbForces = createComboBox(frm)
+cbbForces.Left = 86
+cbbForces.Top = 76
+cbbForces.Width = 310
+cbbForces.Height = 26
+cbbForces.Style = 'csDropDownList'
+
+local btnRefresh = createButton(frm)
+btnRefresh.Caption = '刷新状态'
+btnRefresh.Left = 408
+btnRefresh.Top = 75
+btnRefresh.Width = 132
+btnRefresh.Height = 28
+
+local btnApply = createButton(frm)
+btnApply.Caption = '应用选择'
+btnApply.Left = 16
+btnApply.Top = 118
+btnApply.Width = 124
+btnApply.Height = 32
+
+local btnHandover = createButton(frm)
+btnHandover.Caption = '交还电脑'
+btnHandover.Left = 148
+btnHandover.Top = 118
+btnHandover.Width = 124
+btnHandover.Height = 32
+
+local btnRestore = createButton(frm)
+btnRestore.Caption = '接回上次君主'
+btnRestore.Left = 280
+btnRestore.Top = 118
+btnRestore.Width = 136
+btnRestore.Height = 32
+
+local btnRandom = createButton(frm)
+btnRandom.Caption = '随机切换'
+btnRandom.Left = 424
+btnRandom.Top = 118
+btnRandom.Width = 116
+btnRandom.Height = 32
+
+local lblStatusCap = createLabel(frm)
+lblStatusCap.Caption = '操作状态'
+lblStatusCap.Left = 16
+lblStatusCap.Top = 162
+lblStatusCap.Width = 80
+lblStatusCap.Height = 20
+
+local edtStatus = createMemo(frm)
+edtStatus.Left = 16
+edtStatus.Top = 184
+edtStatus.Width = 524
+edtStatus.Height = 52
+edtStatus.ReadOnly = true
+edtStatus.Text = '等待连接，请先确认已附加 SAN14CE_SC.exe 并载入存档。'
+
+local lblNote = createLabel(frm)
+lblNote.Caption = 'AI 运行中可点「刷新状态」选人接管。请勿点击游戏设定里的「自动操作」。\n切到人控后回游戏等待战略阶段，时间仍在走时点「停止」。'
+lblNote.Left = 16
+lblNote.Top = 244
+lblNote.Width = 524
+lblNote.Height = 40
+lblNote.WordWrap = true
+lblNote.Font.Color = 0x000080
+
+local function set_buttons()
+  btnRefresh.Enabled = not observing
+  cbbForces.Enabled = ready and not observing
+  btnApply.Enabled = ready and not observing
+  btnHandover.Enabled = ready and not observing and expected ~= 0
+  btnRandom.Enabled = ready and not observing and (#available &gt;= 2 or (#available == 1 and expected == 0))
+  btnRestore.Enabled = not observing and session ~= nil and state.last ~= nil
+  if state.last then
+    btnRestore.Caption = '接回' .. state.last.name
+  else
+    btnRestore.Caption = '接回上次君主'
+  end
+end
+
+local function refresh_state()
+  if observing then return end
+  ready = false
+  available = {}
+  cbbForces.Items.Clear()
+  local ok, err = pcall(function()
+    local s = connect_session()
+    if state.lastIdentity and (state.lastIdentity ~= s.identity or s.connectedDate &lt; state.lastDate) then
+      state.last = nil
+    end
+    session = s
+    available = read_forces(s)
+    expected = read_u8(s.map.control + 0x3A)
+    if expected == nil then error('控制字节读取失败。') end
+    local selected = (expected ~= 0) and find_force(expected) or nil
+    if expected ~= 0 and not selected then
+      error('当前控制值没有匹配的可核实君主，请稍后刷新重试。')
+    end
+    cbbForces.Items.Add('无（交还电脑）')
+    local selIdx = 0
+    for i, f in ipairs(available) do
+      cbbForces.Items.Add(string.format('%s  [%d]', f.name, f.id))
+      if selected and f.id == selected.id then selIdx = i end
+    end
+    cbbForces.ItemIndex = selIdx
+    if selected then
+      state.last = { id = selected.id, ruler = selected.ruler, name = selected.name }
+      state.lastIdentity = s.identity
+      state.lastDate = s.connectedDate
+    end
+    lblCurrent.Caption = string.format('当前控制：%s   ·   %s   ·   PID %d',
+      selected and selected.name or '无（电脑）', s.dateText, s.pid)
+    if expected == 0 then
+      edtStatus.Text = '当前无君主（电脑观战）。AI 运行中可直接选人切换。'
+    else
+      edtStatus.Text = string.format('已连接，核实 %d 位君主。选择后点击应用。', #available)
+    end
+    ready = true
+  end)
+  if not ok then
+    session = nil
+    lblCurrent.Caption = '当前控制：未连接或尚未载入战略局面'
+    edtStatus.Text = tostring(err)
+  end
+  set_buttons()
+end
+
+local timer = createTimer(frm)
+timer.Interval = 1100
+timer.Enabled = false
+state.timer = timer
+
+local function finish_observation()
+  timer.Enabled = false
+  local ok, err = pcall(function()
+    local observed = read_u8(session.map.control + 0x3A)
+    local after = read_cities(session)
+    local summary = diff_cities_summary(beforeCities, after)
+    if observed == pendingTarget then
+      expected = observed
+      local active = (expected ~= 0) and find_force(expected) or nil
+      lblCurrent.Caption = string.format('当前控制：%s   ·   %s   ·   PID %d',
+        active and active.name or '无（电脑）', session.dateText, session.pid)
+      if active then
+        state.last = { id = active.id, ruler = active.ruler, name = active.name }
+        state.lastIdentity = session.identity
+        state.lastDate = session.connectedDate
+        for i, f in ipairs(available) do
+          if f.id == active.id then cbbForces.ItemIndex = i break end
+        end
+      else
+        cbbForces.ItemIndex = 0
+      end
+      ready = false
+      if pendingTarget == 0 then
+        edtStatus.Text = actionText .. ' 字段保持。' .. summary .. '。\nAI 运行中可点「刷新状态」选人或直接点接回按钮。'
+      else
+        edtStatus.Text = actionText .. ' 字段保持。' .. summary .. '。\n请回游戏等战略阶段，时间仍在走时点「停止」。'
+      end
+    else
+      ready = false
+      state.last = nil
+      edtStatus.Text = string.format('%s 游戏已将字段改为 %s，接管未确认。请刷新状态。', actionText, tostring(observed))
+    end
+  end)
+  if not ok then
+    ready = false
+    edtStatus.Text = actionText .. ' 后续只读检查失败，请点击刷新状态。' .. tostring(err)
+  end
+  observing = false
+  set_buttons()
+end
+timer.OnTimer = finish_observation
+
+local function apply_target(target, actName)
+  if not ready or observing or not session then return end
+  local targetId = target and target.id or 0
+  if targetId == expected then
+    edtStatus.Text = '目标已是当前控制值，无需写入。'
+    return
+  end
+  local previous = (expected ~= 0) and find_force(expected) or nil
+  if expected ~= 0 and not previous then
+    edtStatus.Text = '当前君主未核实，请点击刷新状态。'
+    return
+  end
+  local wrote = false
+  local ok, err = pcall(function()
+    beforeCities = read_cities(session)
+    local res = write_once(session, expected, target, previous)
+    wrote = true
+    if previous then
+      state.last = { id = previous.id, ruler = previous.ruler, name = previous.name }
+      state.lastIdentity = session.identity
+      state.lastDate = session.connectedDate
+    end
+    pendingTarget = targetId
+    actionText = res
+    observing = true
+    edtStatus.Text = res .. ' 正在只读观察…'
+    set_buttons()
+    timer.Enabled = true
+  end)
+  if not ok then
+    edtStatus.Text = (wrote and '写入已执行，后续检查失败。' or '') .. tostring(err) .. ' 未自动重试。'
+    ready = false
+    if not wrote then observing = false end
+    set_buttons()
+  end
+end
+
+btnRefresh.OnClick = function() refresh_state() end
+
+btnApply.OnClick = function()
+  local idx = cbbForces.ItemIndex
+  if idx == nil or idx &lt; 0 then
+    edtStatus.Text = '请先选择目标君主。'
+    return
+  end
+  if idx == 0 then
+    apply_target(nil, '交还电脑')
+  else
+    apply_target(available[idx], '应用选择')
+  end
+end
+
+btnHandover.OnClick = function()
+  apply_target(nil, '交还电脑')
+end
+
+btnRestore.OnClick = function()
+  if observing or not session or not state.last then return end
+  local remembered = { id = state.last.id, ruler = state.last.ruler, name = state.last.name }
+  local prevId = state.lastIdentity
+  refresh_state()
+  if not ready or not session then return end
+  if session.identity ~= prevId then
+    edtStatus.Text = '进程或剧本已变化，未写入。'
+    return
+  end
+  if expected ~= 0 then
+    edtStatus.Text = '当前已有君主控制，未重复写入。'
+    return
+  end
+  local target = find_force(remembered.id)
+  if not target or target.ruler ~= remembered.ruler or target.name ~= remembered.name then
+    edtStatus.Text = '上次君主已无法核实，未写入。请手动选择。'
+    return
+  end
+  apply_target(target, '接回' .. target.name)
+end
+
+btnRandom.OnClick = function()
+  if not ready or observing or not session then return end
+  local pool = {}
+  for _, f in ipairs(available) do
+    if f.id ~= expected then pool[#pool + 1] = f end
+  end
+  if #pool == 0 then
+    edtStatus.Text = '当前没有其他可切换的有效势力。'
+    return
+  end
+  local seed = os.time()
+  if getTickCount then seed = seed + getTickCount() end
+  math.randomseed(seed)
+  local pick = pool[math.random(1, #pool)]
+  apply_target(pick, '随机切换')
+end
+
+local myRec = memrec
+frm.OnClose = function()
+  if state.timer then pcall(function() state.timer.Enabled = false end) end
+  state.timer = nil
+  state.form = nil
+  if not state.closing and myRec then
+    state.closing = true
+    pcall(function() myRec.Active = false end)
+    state.closing = false
+  end
+  return caFree
+end
+
+frm.show()
+refresh_state()
+
+[DISABLE]
+{$lua}
+if syntaxcheck then return end
+local state = _G.SAN14CE_RulerSwitch
+if state and not state.closing then
+  state.closing = true
+  if state.timer then pcall(function() state.timer.Enabled = false end) end
+  state.timer = nil
+  if state.form then
+    local f = state.form
+    state.form = nil
+    pcall(function() f.close() end)
+  end
+  state.closing = false
+end</AssemblerScript>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>136</ID>
+      <Description>"上限突破与个性设置 [代码级开关，默认不启用]"</Description>
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>137</ID>
+          <Description>"武将能力上限突破 [勾选启用/取消恢复；解除五围100/120钳制]"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{
+  适用版本：三国志14 威力加强传承版套装 1.0.2.0（SAN14CE_SC.exe）
+  作用说明：解除武将五围能力更新与计算时的 100/120 上限钳制（+0x2271F6 与 +0x2319F5），
+            允许高能力值突破默认上限不被截断。
+  使用方式：启动游戏附加进程后勾选启用；取消勾选即可恢复原始指令字节。
+  注意事项：本脚本仅修改运行期内存，不改动磁盘 exe；建议先在独立测试存档确认效果。
+}
+[ENABLE]
+aobscanmodule(ability_cap1_aob, SAN14CE_SC.exe, CA 41 0F B6 C0 41 3A D0 0F 47 C8 88 0B 48 FF C3 48 83 ED 01)
+aobscanmodule(ability_cap2_aob, SAN14CE_SC.exe, B6 C0 7C 07 8B FE 3B F0 0F 4F F8 8B C7 48 8B 9C 24 C8 00 00)
+assert(ability_cap1_aob+08, 0F 47 C8)
+assert(ability_cap2_aob+08, 0F 4F F8)
+registersymbol(ability_cap1_aob)
+registersymbol(ability_cap2_aob)
+
+ability_cap1_aob+08:
+  db 90 90 90
+
+ability_cap2_aob+08:
+  db 90 90 90
+
+[DISABLE]
+assert(ability_cap1_aob+08, 90 90 90)
+assert(ability_cap2_aob+08, 90 90 90)
+ability_cap1_aob+08:
+  db 0F 47 C8
+
+ability_cap2_aob+08:
+  db 0F 4F F8
+
+unregistersymbol(ability_cap2_aob)
+unregistersymbol(ability_cap1_aob)
+</AssemblerScript>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>138</ID>
+          <Description>"新武将/编辑五围上限突破 [勾选启用/取消恢复；解除导入与编辑时的100钳制]"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{
+  适用版本：三国志14 威力加强传承版套装 1.0.2.0（SAN14CE_SC.exe）
+  作用说明：解除武将导入与编辑写入时的基础五围（+0x124）及成长余量（+0x12A）100 上限钳制
+            （+0x322BC1 与 +0x322BDD）。
+  使用方式：启动游戏附加进程后勾选启用；取消勾选即可恢复原始指令字节。
+  注意事项：本脚本仅修改运行期内存，不改动磁盘 exe；建议配合「武将能力上限突破」使用。
+}
+[ENABLE]
+aobscanmodule(new_ability_cap1_aob, SAN14CE_SC.exe, 83 F8 04 77 0E 83 F9 64 41 0F 47 CE 88 8C 18 24 01 00 00 0F)
+aobscanmodule(new_ability_cap2_aob, SAN14CE_SC.exe, 83 F8 04 77 0E 83 F9 64 41 0F 47 CE 88 8C 18 2A 01 00 00 42)
+assert(new_ability_cap1_aob+08, 41 0F 47 CE)
+assert(new_ability_cap2_aob+08, 41 0F 47 CE)
+registersymbol(new_ability_cap1_aob)
+registersymbol(new_ability_cap2_aob)
+
+new_ability_cap1_aob+08:
+  db 90 90 90 90
+
+new_ability_cap2_aob+08:
+  db 90 90 90 90
+
+[DISABLE]
+assert(new_ability_cap1_aob+08, 90 90 90 90)
+assert(new_ability_cap2_aob+08, 90 90 90 90)
+new_ability_cap1_aob+08:
+  db 41 0F 47 CE
+
+new_ability_cap2_aob+08:
+  db 41 0F 47 CE
+
+unregistersymbol(new_ability_cap2_aob)
+unregistersymbol(new_ability_cap1_aob)
+</AssemblerScript>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>139</ID>
+          <Description>"武将个性上限突破至9个（含允许相斥） [勾选启用/取消恢复；解锁第6～9个性槽并跳过互斥清空]"</Description>
+          <VariableType>Auto Assembler Script</VariableType>
+          <AssemblerScript>{
+  适用版本：三国志14 威力加强传承版套装 1.0.2.0（SAN14CE_SC.exe）
+  作用说明：将武将个性数量校验、读取与判定上限由 5 槽放宽至 9 槽（+0x226E54 / +0x231ECA / +0x2345E7），
+            并跳过互斥个性清空分支（+0x226EA6），支持同时拥有相斥个性。
+  使用方式：启动游戏附加进程后勾选启用；取消勾选即可恢复全部 4 处原始指令字节。
+  注意事项：本脚本仅修改运行期内存，不改动磁盘 exe；若使用外部编辑器写入超过 5 个个性或相斥个性，
+            请先勾选本项再读档或刷新武将数据。
+}
+[ENABLE]
+aobscanmodule(trait_cap_chk_aob, SAN14CE_SC.exe, 84 6A 01 00 00 41 FF C4 41 83 FC 05 0F 8F 76 01 00 00 4D 85)
+aobscanmodule(trait_conflict_aob, SAN14CE_SC.exe, C0 75 F2 EB 09 48 85 C0 0F 85 28 01 00 00 83 3D 3D F4 5A 02)
+aobscanmodule(trait_cap_read_aob, SAN14CE_SC.exe, 24 38 48 83 C4 20 5F C3 83 FB 05 7D E9 0F B7 84 5F 50 01 00)
+aobscanmodule(trait_cap_has_aob, SAN14CE_SC.exe, 0D C0 F3 FF 85 C0 74 0D 48 83 FB 05 7C 04 33 C0 EB 03 0F B7)
+assert(trait_cap_chk_aob+0B, 05)
+assert(trait_conflict_aob+08, 0F 85 28 01 00 00)
+assert(trait_cap_read_aob+0A, 05)
+assert(trait_cap_has_aob+0B, 05)
+registersymbol(trait_cap_chk_aob)
+registersymbol(trait_conflict_aob)
+registersymbol(trait_cap_read_aob)
+registersymbol(trait_cap_has_aob)
+
+trait_cap_chk_aob+0B:
+  db 09
+
+trait_conflict_aob+08:
+  db 90 90 90 90 90 90
+
+trait_cap_read_aob+0A:
+  db 09
+
+trait_cap_has_aob+0B:
+  db 09
+
+[DISABLE]
+assert(trait_cap_chk_aob+0B, 09)
+assert(trait_conflict_aob+08, 90 90 90 90 90 90)
+assert(trait_cap_read_aob+0A, 09)
+assert(trait_cap_has_aob+0B, 09)
+trait_cap_chk_aob+0B:
+  db 05
+
+trait_conflict_aob+08:
+  db 0F 85 28 01 00 00
+
+trait_cap_read_aob+0A:
+  db 05
+
+trait_cap_has_aob+0B:
+  db 05
+
+unregistersymbol(trait_cap_has_aob)
+unregistersymbol(trait_cap_read_aob)
+unregistersymbol(trait_conflict_aob)
+unregistersymbol(trait_cap_chk_aob)
+</AssemblerScript>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>

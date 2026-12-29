@@ -1,0 +1,4 @@
+# 内存只读核验、窗口截图与局内验收脚本依赖（Windows）
+capstone>=5.0
+Pillow>=10.0
+pywin32>=306

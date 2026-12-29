@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="34">
+  <CheatEntries>
+    
+    
+    <CheatEntry><ID>75</ID><Description>"专家模式"</Description><Options moHideChildren="1" /><GroupHeader>1</GroupHeader><CheatEntries><CheatEntry>
+      <ID>1</ID>
+      <Description>"自势力邻接区域效果（专家模式设定）"</Description>
+      <LastState Value="150" RealAddress="7FF75031BEF4" />
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14CE_SC.exe+1A4BEF4</Address>
+    </CheatEntry><CheatEntry>
+      <ID>2</ID>
+      <Description>"他势力邻接区域效果（专家模式设定）"</Description>
+      <LastState Value="100" RealAddress="7FF75031BF0C" />
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14CE_SC.exe+1A4BF0C</Address>
+    </CheatEntry></CheatEntries></CheatEntry><CheatEntry>
+      <ID>3</ID>
+      <Description>"基础难度府加成比（传承版1.0.2.0；旧CT数值指纹匹配）"</Description>
+      <Options moHideChildren="1" />
+      <LastState Value="" RealAddress="00000000" />
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>4</ID>
+          <Description>"玩家每满府基准值（当前4）"</Description>
+          <LastState Value="4" RealAddress="7FF75031CCF8" />
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4CCF8</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>5</ID>
+          <Description>"顶级难度电脑每满府加成（当前24；相当于6个玩家府）"</Description>
+          <LastState Value="19" RealAddress="7FF75031CD20" />
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4CD20</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>6</ID>
+          <Description>"最大府加成比例（旧CT 140；传承版当前值）"</Description>
+          <LastState Value="140" RealAddress="7FF75031CD14" />
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4CD14</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>7</ID>
+          <Description>"超级难度每府额外加成（旧CT 16；传承版当前值）"</Description>
+          <LastState Value="16" RealAddress="7FF75031CCFC" />
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>4 Bytes</VariableType>
+          <Address>SAN14CE_SC.exe+1A4CCFC</Address>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>8</ID>
+      <Description>"旧CT开局规则项目（结构候选，传承版 1.0.2.0）"</Description>
+      <Options moHideChildren="1" />
+      <LastState Value="" Activated="1" RealAddress="00000000" />
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>9</ID>
+          <Description>"候选副本 A（基址 +1A4BCC8）"</Description>
+          <Options moHideChildren="1" />
+          <LastState Value="" RealAddress="00000000" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>10</ID>
+              <Description>"游戏难度（副本 A）"</Description>
+              <LastState Value="4" Activated="1" RealAddress="7FF75031BCC8" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BCC8</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>11</ID>
+              <Description>"寿命（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BCCC" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BCCC</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>12</ID>
+              <Description>"战死（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BCD0" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BCD0</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>13</ID>
+              <Description>"自动发生历史事件（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BCDC" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BCDC</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>14</ID>
+              <Description>"女性武将（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD18" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD18</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>15</ID>
+              <Description>"在野武将登场城市（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD19" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD19</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>16</ID>
+              <Description>"恢复伤兵（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD20" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD20</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>17</ID>
+              <Description>"灾害（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD24" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD24</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>18</ID>
+              <Description>"提案（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD28" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD28</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>19</ID>
+              <Description>"战法伤害（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD58" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD58</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>20</ID>
+              <Description>"单挑（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD5C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD5C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>21</ID>
+              <Description>"包围占领（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD60" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD60</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>22</ID>
+              <Description>"邻接区域效果（旧CT开关）（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD64" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD64</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>23</ID>
+              <Description>"恢复耐久（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD68" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD68</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>24</ID>
+              <Description>"伤兵（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD6C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD6C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>25</ID>
+              <Description>"武将负伤（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD70" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD70</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>26</ID>
+              <Description>"显示敌部队情报（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD74" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD74</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>27</ID>
+              <Description>"合作效果（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD78" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD78</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>28</ID>
+              <Description>"武将的血缘关系（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD7C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD7C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>29</ID>
+              <Description>"截断兵线效果（断粮影响）（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD80" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD80</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>30</ID>
+              <Description>"自动占领范围（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD84" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD84</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>31</ID>
+              <Description>"燃烧伤害（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD88" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD88</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>32</ID>
+              <Description>"士气影响（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BD8C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD8C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>33</ID>
+              <Description>"合并势力（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD98" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD98</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>34</ID>
+              <Description>"交易的移动天数（副本 A）"</Description>
+              <LastState Value="1" RealAddress="7FF75031BD9C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BD9C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>35</ID>
+              <Description>"来自异民族势力攻击（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BDA0" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BDA0</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>36</ID>
+              <Description>"输送部队机动（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BDA4" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BDA4</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>37</ID>
+              <Description>"俘虏（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BDA8" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BDA8</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>38</ID>
+              <Description>"敌势力的计略执行（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BDAC" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BDAC</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>39</ID>
+              <Description>"敌势力的解除执行（副本 A）"</Description>
+              <LastState Value="0" RealAddress="7FF75031BDB0" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4BDB0</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>40</ID>
+          <Description>"候选副本 B（基址 +1A4C3B8）"</Description>
+          <Options moHideChildren="1" />
+          <LastState Value="" RealAddress="00000000" />
+          <GroupHeader>1</GroupHeader>
+          <CheatEntries>
+            <CheatEntry>
+              <ID>41</ID>
+              <Description>"游戏难度（副本 B）"</Description>
+              <LastState Value="4" Activated="1" RealAddress="7FF75031C3B8" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C3B8</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>42</ID>
+              <Description>"寿命（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C3BC" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C3BC</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>43</ID>
+              <Description>"战死（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C3C0" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C3C0</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>44</ID>
+              <Description>"自动发生历史事件（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C3CC" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C3CC</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>45</ID>
+              <Description>"女性武将（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C408" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C408</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>46</ID>
+              <Description>"在野武将登场城市（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C409" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C409</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>47</ID>
+              <Description>"恢复伤兵（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C410" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C410</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>48</ID>
+              <Description>"灾害（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C414" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C414</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>49</ID>
+              <Description>"提案（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C418" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C418</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>50</ID>
+              <Description>"战法伤害（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C448" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C448</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>51</ID>
+              <Description>"单挑（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C44C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C44C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>52</ID>
+              <Description>"包围占领（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C450" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C450</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>53</ID>
+              <Description>"邻接区域效果（旧CT开关）（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C454" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C454</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>54</ID>
+              <Description>"恢复耐久（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C458" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C458</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>55</ID>
+              <Description>"伤兵（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C45C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C45C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>56</ID>
+              <Description>"武将负伤（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C460" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C460</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>57</ID>
+              <Description>"显示敌部队情报（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C464" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C464</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>58</ID>
+              <Description>"合作效果（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C468" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C468</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>59</ID>
+              <Description>"武将的血缘关系（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C46C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C46C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>60</ID>
+              <Description>"截断兵线效果（断粮影响）（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C470" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>Byte</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C470</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>61</ID>
+              <Description>"自动占领范围（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C474" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C474</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>62</ID>
+              <Description>"燃烧伤害（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C478" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C478</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>63</ID>
+              <Description>"士气影响（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C47C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C47C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>64</ID>
+              <Description>"合并势力（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C488" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C488</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>65</ID>
+              <Description>"交易的移动天数（副本 B）"</Description>
+              <LastState Value="1" RealAddress="7FF75031C48C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C48C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>66</ID>
+              <Description>"来自异民族势力攻击（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C490" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C490</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>67</ID>
+              <Description>"输送部队机动（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C494" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C494</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>68</ID>
+              <Description>"俘虏（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C498" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C498</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>69</ID>
+              <Description>"敌势力的计略执行（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C49C" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C49C</Address>
+            </CheatEntry>
+            <CheatEntry>
+              <ID>70</ID>
+              <Description>"敌势力的解除执行（副本 B）"</Description>
+              <LastState Value="0" RealAddress="7FF75031C4A0" />
+              <ShowAsSigned>0</ShowAsSigned>
+              <VariableType>4 Bytes</VariableType>
+              <Address>SAN14CE_SC.exe+1A4C4A0</Address>
+            </CheatEntry>
+          </CheatEntries>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>71</ID>
+      <Description>"旧CT滤镜浮点常量（唯一片段匹配）"</Description>
+      <Options moHideChildren="1" />
+      <LastState Value="" Activated="1" RealAddress="00000000" />
+      <GroupHeader>1</GroupHeader>
+      <CheatEntries>
+        <CheatEntry>
+          <ID>72</ID>
+          <Description>"影响滤镜2.5（旧CT项目名；当前值4.5）"</Description>
+          <LastState Value="4.5" RealAddress="7FF74FC17C1C" />
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Float</VariableType>
+          <Address>SAN14CE_SC.exe+1347C1C</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>73</ID>
+          <Description>"影响滤镜3.5（旧CT项目名；当前值5.5）"</Description>
+          <LastState Value="5.5" RealAddress="7FF74FC17C24" />
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Float</VariableType>
+          <Address>SAN14CE_SC.exe+1347C24</Address>
+        </CheatEntry>
+        <CheatEntry>
+          <ID>74</ID>
+          <Description>"地图滤镜相关（旧CT值6；传承版匹配）"</Description>
+          <LastState Value="6" RealAddress="7FF74FC17C28" />
+          <ShowAsSigned>0</ShowAsSigned>
+          <VariableType>Float</VariableType>
+          <Address>SAN14CE_SC.exe+1347C28</Address>
+        </CheatEntry>
+      </CheatEntries>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols />
+</CheatTable>

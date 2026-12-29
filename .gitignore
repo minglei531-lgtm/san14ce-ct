@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 本地运行产出（截图、临时复核目录）
+evidence/runtime/**
+!evidence/runtime/.gitkeep
+
+# 验收截图不进库（体量大）；日志已在 evidence/logs
+evidence/**/*.jpg
+evidence/**/*.jpeg
+evidence/**/*.png
+evidence/**/*.bmp
+
+# 编辑器与系统
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini

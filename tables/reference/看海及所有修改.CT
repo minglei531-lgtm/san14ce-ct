@@ -1,0 +1,312 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CheatTable CheatEngineTableVersion="34">
+  <CheatEntries>
+    <CheatEntry>
+      <ID>0</ID>
+      <Description>"最大府加成时加成比例"</Description>
+      <LastState Value="140" RealAddress="7FF62D2FBE84"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.exe+18EBE84 </Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>7</ID>
+      <Description>"超级难度每府额外加成"</Description>
+      <LastState Value="16" RealAddress="7FF62D2FBE7C"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14Pk_sc.exe+18EBE7C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>3</ID>
+      <Description>"顶级难度（不对的地址)"</Description>
+      <ShowAsHex>1</ShowAsHex>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>7FF765F5BE8C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>4</ID>
+      <Description>"游戏难度"</Description>
+      <LastState Value="4" RealAddress="7FF62D2FA648"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.EXE+18EA648</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>6</ID>
+      <Description>"区域附加成大小"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA6E4"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.EXE+18EA6E4</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>8</ID>
+      <Description>"顶级难度每府额外加成"</Description>
+      <LastState Value="24" RealAddress="7FF62D2FBE8C"/>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.exe+18EBE8C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>9</ID>
+      <Description>"自己每府加成大小"</Description>
+      <LastState Value="24" Activated="1" RealAddress="7FF62D2FBD84"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.EXE+18EBD84</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>10</ID>
+      <Description>"自动发生历史事件"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA65C"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA65C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>11</ID>
+      <Description>"恢复伤兵"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA6A0"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6A0</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>16</ID>
+      <Description>"提案"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA6A8"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6A8</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>15</ID>
+      <Description>"灾害"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA6A4"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6A4</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>17</ID>
+      <Description>"战死"</Description>
+      <LastState Value="2" RealAddress="7FF62D2FA650"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA650</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>12</ID>
+      <Description>"寿命"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA64C"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA64C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>35</ID>
+      <Description>"女性武将"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA698"/>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.exe+18EA698</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>36</ID>
+      <Description>"在野武将登场城市"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA699"/>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.exe+18EA699</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>18</ID>
+      <Description>"战法伤害"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA6D8"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6D8</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>19</ID>
+      <Description>"单挑"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA6DC"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6DC</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>37</ID>
+      <Description>"包围占领"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA6E0"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6E0</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>38</ID>
+      <Description>"邻接区域效果（府加成）"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA6E4"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.EXE+18EA6E4</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>20</ID>
+      <Description>"恢复耐久"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA6E8"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6E8</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>13</ID>
+      <Description>"伤兵"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA6EC"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6EC</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>21</ID>
+      <Description>"武将负伤"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA6F0"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6F0</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>22</ID>
+      <Description>"显示敌部队情报"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA6F4"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6F4</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>23</ID>
+      <Description>"合作效果"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA6F8"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6F8</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>24</ID>
+      <Description>"武将的血缘关系"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA6FC"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA6FC</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>39</ID>
+      <Description>"截断兵线效果（断粮影响）"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA700"/>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.exe+18EA700</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>25</ID>
+      <Description>"自动占领范围"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA704"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA704</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>26</ID>
+      <Description>"燃烧伤害"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA708"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA708</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>27</ID>
+      <Description>"士气影响"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA70C"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA70C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>28</ID>
+      <Description>"合并势力"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA718"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA718</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>29</ID>
+      <Description>"交易的移动天数"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA71C"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA71C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>30</ID>
+      <Description>"来自异民族势力攻击"</Description>
+      <LastState Value="1" RealAddress="7FF62D2FA720"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA720</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>31</ID>
+      <Description>"输送部队机动"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA724"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA724</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>32</ID>
+      <Description>"俘虏"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA728"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA728</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>33</ID>
+      <Description>"敌势力的计略执行"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA72C"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA72C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>34</ID>
+      <Description>"敌势力的解除执行"</Description>
+      <LastState Value="0" RealAddress="7FF62D2FA730"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+18EA730</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>2</ID>
+      <Description>"视角远近，全景用5，显示部队用4，勾选锁定"</Description>
+      <LastState Value="1" RealAddress="7FF62D3F68E0"/>
+      <VariableType>4 Bytes</VariableType>
+      <Address>SAN14PK_SC.exe+19E68E0</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>5</ID>
+      <Description>"视角上限cmp，看海用5"</Description>
+      <LastState Value="6" RealAddress="7FF62BA1D149"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.exe+D146+3</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>40</ID>
+      <Description>"地图滤镜相关，看海用5"</Description>
+      <LastState Value="6" RealAddress="7FF62CC4EA38"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Float</VariableType>
+      <Address>SAN14PK_SC.exe+123EA38</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>41</ID>
+      <Description>"mov，看海用5"</Description>
+      <LastState Value="6" RealAddress="7FF62BA1D156"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Byte</VariableType>
+      <Address>SAN14PK_SC.exe+D154+2</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>42</ID>
+      <Description>"影响滤镜2.5"</Description>
+      <LastState Value="4.5" RealAddress="7FF62CC4EA2C"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Float</VariableType>
+      <Address>SAN14PK_SC.exe+123EA2C</Address>
+    </CheatEntry>
+    <CheatEntry>
+      <ID>43</ID>
+      <Description>"影响滤镜3.5"</Description>
+      <LastState Value="5.5" RealAddress="7FF62CC4EA34"/>
+      <ShowAsSigned>0</ShowAsSigned>
+      <VariableType>Float</VariableType>
+      <Address>SAN14PK_SC.exe+123EA34 </Address>
+    </CheatEntry>
+  </CheatEntries>
+  <UserdefinedSymbols/>
+</CheatTable>
